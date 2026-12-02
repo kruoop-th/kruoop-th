@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kruoop.com"><img src="https://img.shields.io/badge/%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9F%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B8%B5%E0%B9%88%20kruoop.com-FFC700?style=for-the-badge&logo=googlechrome&logoColor=white" alt="เรียนฟรีที่ kruoop.com"/></a>
+  <a href="https://kruoop.com"><img src="https://img.shields.io/badge/Learn%20free%20%C2%B7%20kruoop.com-FFC700?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Learn free at kruoop.com"/></a>
   <a href="https://boombignose.org"><img src="https://img.shields.io/badge/BoomBigNose-0F1B2D?style=for-the-badge&logo=youtube&logoColor=white" alt="BoomBigNose"/></a>
 </p>
 
